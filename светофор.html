@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Куки</title>
+</head>
+<body>
+    <input id = "vvod" type = "text" placeholder = "Введите имя">
+	<button type = "button" onclick = "save()">Сохранить</button>
+	<button type = "button" onclick = "vivod()">Вывести</button>
+	<p id = "out"></p>
+
+    <script>
+       function save()
+	   {
+	     document.cookie = "name=Андрей; path=/";
+		 localStorage.setItem("name","Андрей");
+		 vivod();
+	   }
+	    function vivod() {
+            let text = "Куки: " + document.cookie + "\n" +
+                       "localStorage: " + localStorage.getItem("name");
+            alert(text);
+	   }
+    </script>
+</body>
+</html>
